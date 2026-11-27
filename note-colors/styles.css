@@ -1,0 +1,24 @@
+.nc-modal .nc-swatches {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.nc-modal .nc-swatch {
+  height: 36px;
+  padding: 0;
+  border-radius: 8px;
+  border: 2px solid transparent;
+  box-shadow: none;
+  cursor: pointer;
+  transition: transform 80ms ease;
+}
+
+.nc-modal .nc-swatch:hover {
+  transform: scale(1.06);
+}
+
+.nc-modal .nc-swatch.is-selected {
+  border-color: var(--text-normal);
+}

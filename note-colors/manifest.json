@@ -1,0 +1,9 @@
+{
+  "id": "note-colors",
+  "name": "Note & Folder Colors",
+  "version": "1.2.0",
+  "minAppVersion": "1.4.0",
+  "description": "Color notes and folders in the file explorer for easier navigation.",
+  "author": "Michał",
+  "isDesktopOnly": false
+}
